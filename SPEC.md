@@ -136,8 +136,8 @@ When `AGENTS.md` exists and no `CLAUDE.md` exists, the check shall report
 `no-claude` as an advisory. Claude Code reads the `AGENTS.md` by default, so the
 repo is guided; what the missing pointer costs is the sessions where direct
 reading is off — an older version, the built-in `agents-md` plugin disabled,
-the first session after an upgrade — plus `/memory` and `/context` listing and
-`InstructionsLoaded` hooks, none of which fire for an `AGENTS.md` read directly.
+the first session after an upgrade — plus `/memory` and `/context` listing,
+neither of which shows an `AGENTS.md` read directly.
 That is a portability gap, not an unguided repo, and the two are worth telling
 apart.
 
